@@ -66,7 +66,7 @@ class AgentState(TypedDict):
 def get_llm(temperature: float = 0.3) -> ChatGoogleGenerativeAI:
     return ChatGoogleGenerativeAI(
         model=settings.GEMINI_MODEL,
-        google_api_key="AIzaSyAnZwle1wInf8eVy3mzuRFjbiMJXR00fzs",
+        google_api_key=settings.GEMINI_API_KEY,
         temperature=temperature,
     )
 
