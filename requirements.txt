@@ -1,0 +1,33 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# LLM & AI
+google-generativeai==0.8.3
+langchain==0.3.13
+langchain-google-genai==2.0.7
+langchain-community==0.3.13
+langgraph==0.2.60
+sentence-transformers
+
+# Vector DB
+chromadb==0.5.23
+
+# Database
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# Document processing
+pypdf==5.1.0
+python-multipart==0.0.20
+pillow==11.1.0
+
+# Utilities
+httpx==0.28.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+loguru==0.7.3

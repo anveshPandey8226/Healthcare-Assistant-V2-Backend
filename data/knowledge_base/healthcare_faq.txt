@@ -1,0 +1,190 @@
+HEALTHCARE ASSISTANT - KNOWLEDGE BASE
+=====================================
+
+## DEPARTMENTS & SPECIALIZATIONS
+
+### Cardiology
+Cardiology deals with disorders of the heart and cardiovascular system. Our cardiology department 
+handles conditions like hypertension (high blood pressure), coronary artery disease, heart failure, 
+arrhythmias, and heart valve problems. Consultations are available Monday to Saturday, 9 AM to 5 PM.
+Common tests: ECG, Echocardiogram, Stress Test, Holter Monitor, Angiography.
+
+### Orthopedics
+Orthopedics focuses on the musculoskeletal system - bones, joints, muscles, tendons, and ligaments.
+We treat fractures, joint pain, arthritis, sports injuries, back pain, and spine disorders.
+Available procedures: X-ray, MRI, bone density scan, joint replacement surgery, physiotherapy.
+Department hours: Monday to Friday, 8 AM to 6 PM.
+
+### Neurology
+Neurology covers disorders of the nervous system including the brain and spinal cord.
+Conditions treated: migraines, epilepsy, Parkinson's disease, stroke, multiple sclerosis, neuropathy.
+Diagnostic tests available: EEG, MRI/CT scan, nerve conduction study, lumbar puncture.
+Emergency neurology services available 24/7.
+
+### Pediatrics
+Our pediatrics department cares for children from birth to 18 years.
+Services: vaccinations, growth monitoring, developmental assessment, treatment of childhood illnesses.
+Well-child visits recommended at: 1 month, 2 months, 4 months, 6 months, 9 months, 12 months, 18 months, 24 months, then annually.
+Vaccination schedule follows national immunization guidelines.
+
+### Dermatology
+Dermatology treats skin, hair, and nail conditions.
+Common conditions: acne, eczema, psoriasis, rosacea, skin infections, hair loss, skin cancer screening.
+Procedures: skin biopsy, cryotherapy, laser treatment, phototherapy, allergy patch testing.
+Available Monday, Wednesday, Friday: 9 AM to 4 PM.
+
+### General Medicine
+General medicine provides primary healthcare for adults.
+Services: routine check-ups, chronic disease management (diabetes, hypertension), preventive care,
+health screenings, and referrals to specialists.
+Available all days: 8 AM to 8 PM including weekends.
+
+### ENT (Ear, Nose & Throat)
+ENT department treats conditions of the ear, nose, throat, head and neck.
+Common conditions: hearing loss, sinusitis, tonsillitis, thyroid disorders, sleep apnea, vertigo.
+Procedures: audiometry, nasal endoscopy, tonsillectomy, adenoidectomy, sinus surgery.
+
+### Gynecology
+Gynecology provides comprehensive women's health services.
+Services: routine pelvic exams, Pap smears, pregnancy care, fertility consultations, menopause management.
+Conditions treated: PCOS, endometriosis, fibroids, ovarian cysts, menstrual disorders.
+Available Monday to Saturday: 9 AM to 5 PM.
+
+---
+
+## APPOINTMENT INFORMATION
+
+### How to Book an Appointment
+1. Call our helpline: 1800-HEALTH (available 24/7)
+2. Use our online portal or mobile app
+3. Walk-in appointments available for General Medicine only
+4. Emergency cases: proceed directly to the Emergency Department
+
+### Appointment Policies
+- Please arrive 15 minutes before your scheduled appointment
+- Bring: photo ID, insurance card, previous medical records, list of current medications
+- Cancellations should be made at least 24 hours in advance
+- Late arrivals (more than 15 minutes) may need to reschedule
+- First-time patients should arrive 30 minutes early for registration
+
+### Consultation Fees
+- General Medicine: ₹500
+- Specialist Consultation (Cardiology, Neurology, etc.): ₹800-₹1500
+- Follow-up visits: 50% discount within 7 days
+- Emergency consultation: ₹1000 (additional charges may apply)
+
+---
+
+## FREQUENTLY ASKED QUESTIONS
+
+### Q: What documents do I need to bring for my first visit?
+A: Please bring a valid photo ID (Aadhar card, passport, or driving license), your insurance card if applicable, 
+any previous medical records or reports, and a list of medications you currently take.
+
+### Q: Can I book appointments for family members?
+A: Yes, you can book appointments for family members. You'll need to provide their details including name, 
+date of birth, and contact information.
+
+### Q: What if I miss my appointment?
+A: If you miss your appointment without prior notice, you may be charged a no-show fee of ₹200. 
+Please contact us at least 2 hours before your appointment if you need to cancel or reschedule.
+
+### Q: Are online consultations available?
+A: Yes, we offer telemedicine consultations for follow-ups and minor ailments. Video consultations 
+are available for General Medicine, Dermatology, and Psychiatry. Contact us to schedule.
+
+### Q: How do I access my medical records?
+A: Medical records can be accessed through our patient portal. You can also request records in person
+with valid ID. Records are available within 3-5 business days.
+
+### Q: What are the visiting hours?
+A: Visiting hours are from 10 AM to 12 PM and 5 PM to 7 PM. ICU visits are restricted to 
+immediate family only, 30 minutes per visit.
+
+---
+
+## EMERGENCY GUIDELINES
+
+### When to Visit the Emergency Department
+- Chest pain or pressure
+- Difficulty breathing or shortness of breath
+- Sudden severe headache
+- Signs of stroke: facial drooping, arm weakness, speech difficulty
+- Severe allergic reactions
+- High fever above 104°F (40°C)
+- Severe abdominal pain
+- Loss of consciousness
+- Severe bleeding that won't stop
+
+### Emergency Contact
+Emergency Department: Available 24/7
+Ambulance Services: 108 (National Emergency Number)
+Hospital Helpline: 1800-HEALTH
+
+---
+
+## INSURANCE & BILLING
+
+### Accepted Insurance
+We accept all major insurance providers including:
+- Star Health Insurance
+- HDFC ERGO Health Insurance
+- ICICI Lombard
+- New India Assurance
+- United India Insurance
+- Bajaj Allianz Health Insurance
+- Ayushman Bharat (PMJAY)
+
+### Cashless Treatment
+Cashless treatment is available for all empanelled insurance providers.
+Please present your insurance card and pre-authorization letter at the time of admission.
+
+### Payment Options
+- Cash, Credit/Debit cards accepted
+- UPI payments (PhonePe, Google Pay, Paytm)
+- Net banking
+- EMI options available for major procedures
+
+---
+
+## HEALTH TIPS
+
+### Managing Diabetes
+- Monitor blood sugar levels regularly
+- Take medications as prescribed
+- Follow a balanced diet low in refined carbohydrates
+- Exercise at least 150 minutes per week
+- Attend regular check-ups every 3 months
+- Check feet daily for sores or infections
+- Target HbA1c below 7%
+
+### Heart Health
+- Maintain a heart-healthy diet (fruits, vegetables, whole grains)
+- Limit sodium intake to less than 2,300 mg per day
+- Quit smoking and limit alcohol
+- Exercise regularly - at least 30 minutes of moderate activity most days
+- Monitor blood pressure regularly
+- Manage stress through meditation, yoga, or deep breathing
+
+### COVID-19 & Respiratory Health
+- Stay up to date with vaccinations
+- Practice good hand hygiene
+- Wear masks in crowded, poorly ventilated spaces if symptomatic
+- Seek medical attention if experiencing difficulty breathing
+
+### Mental Health Support
+Our hospital provides mental health services including psychiatry and counseling.
+If you're experiencing anxiety, depression, or other mental health concerns, please reach out.
+Mental health helpline: iCall - 9152987821
+
+---
+
+## PHARMACY SERVICES
+
+Our in-house pharmacy is available 24/7.
+- Prescription medications
+- Over-the-counter medicines
+- Medical devices and equipment
+- Home healthcare products
+
+Delivery service available within 10 km radius. Contact pharmacy: 1800-PHARMA
